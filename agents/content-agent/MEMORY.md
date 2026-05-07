@@ -26,6 +26,11 @@ _Henüz veri yok._
 - Base URL: `https://nevdijital.com/blog/wp-json/wp/v2`
 - Yayın endpoint: `POST /posts`
 - Durum: Taslak = `status: draft`, Yayın = `status: publish` (insan onayı gerekli)
+- **UYARI (2026-05-07):** REST API dışarıdan `403 host_not_allowed` döndürüyor. WAF veya IP allowlist kısıtlaması var. Agent çalıştığı ortamın IP'si allowlist'te olmalı. Çözüm seçenekleri: IP whitelist eklemek, n8n proxy kullanmak veya manuel yayın.
+
+## Gemini API Notes
+
+- **UYARI (2026-05-07):** `AIzaSyCytVMDuqyWaS3YNDYEZhOhGGnQXGw3_Us` key'i geçersiz (API_KEY_INVALID). Gemini API key yenilenmeli.
 
 ## Audience Insights
 
