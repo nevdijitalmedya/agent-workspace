@@ -26,6 +26,14 @@ _Henüz veri yok._
 - Base URL: `https://nevdijital.com/blog/wp-json/wp/v2`
 - Yayın endpoint: `POST /posts`
 - Durum: Taslak = `status: draft`, Yayın = `status: publish` (insan onayı gerekli)
+- **⚠️ 2026-05-08:** `Host not in allowlist` hatası alındı. Agent'ın çalıştığı sunucu IP'si WP güvenlik katmanı tarafından engelleniyor. WP tarafında IP whitelist gerekiyor.
+- Auth yöntemi: Basic (base64 username:app_password)
+
+## Gemini API Notes
+
+- Model: `imagen-3.0-generate-002` veya `imagen-2.0-generate-001`
+- Endpoint: `https://generativelanguage.googleapis.com/v1beta/models/{model}:predict`
+- **⚠️ 2026-05-08:** Sağlanan API anahtarı `API_KEY_INVALID` hatası veriyor. Yeni anahtar gerekiyor.
 
 ## Audience Insights
 
